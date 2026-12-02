@@ -1,0 +1,20 @@
+{
+  "precheck": {
+    "version": "1.3.9",
+    "timestamp": "2026-12-02T05:26:02.833884+00:00",
+    "pdk": "sky130A",
+    "passed": true,
+    "checks": {
+      "topcell_check": {
+        "status": "pass",
+        "duration_s": 0.6
+      },
+      "magic_drc": {
+        "status": "skip",
+        "duration_s": 0,
+        "reason": "optional (use --magic-drc to include)"
+      }
+    },
+    "input_file_hash": "7a84640992a86498e15152c80bb87053f770442f"
+  }
+}
